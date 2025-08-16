@@ -1,0 +1,286 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html ,
+body{
+    height: 100vh;
+    width: 100%;
+}
+
+.page1{
+    background-image: url(hero_image.png);
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #270082;
+    height: 8vh;
+}
+
+.navigation a{
+   list-style-type: none;
+   color: white;
+   text-decoration: none;
+   display: inline-block;
+   margin-right: 20px;
+}
+
+.navigation ul{
+    padding-right: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+}
+
+.part1 h1{
+  color:white;
+  font-weight: 800;
+  padding-left:40px;
+}
+
+.hero-content{
+    padding-top:15%;
+}
+
+.hero-content h1{
+    color:white;
+    font-size: 45px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.hero-content h2{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.hero-content p{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.page2{
+    background-color: #281154;
+    min-height: 100vh;
+    width: 100%;
+    position:relative;
+    color:white;
+    padding-top:20px;
+}
+
+.page2 h1{
+    font-size: xx-large;
+    text-align: center;
+}
+
+.page2 h2{
+    font-size: x-large;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.page2 h4{
+    margin-top: 15px; 
+    text-align: center;
+    
+}
+
+.lower button{
+ height: 40px;
+ width: 150px;
+ margin-left: 66%;
+ margin-bottom: 17px;
+ background-color: #DC0000;
+color: white;
+border: none;
+border-radius: 4px;
+}
+
+.lower{
+    position: absolute;
+    bottom: -300px;
+}
+
+.lower p{
+  width: 800px;
+  height: 30px;
+   margin-left: 47%;
+   margin-bottom: 10px;
+   padding-top: 5px;
+}
+
+.lower img{
+    margin-left: 30%;
+    height:100vh;
+}
+
+.page3{
+    min-height: 180vh;
+    width: 100%;
+}
+
+.page3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.upar{
+    margin-top: 300px;
+    text-align: center;
+}
+
+.upar h2{
+   font-size: 18px;
+    margin-bottom: 15px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.upar p{
+    width: 1000px;
+    font-size: medium;
+    height: 80px;
+    line-height: 25px;
+
+}
+
+.read button{
+    margin-top: 20px;
+    height: 40px;
+    width: 120px;
+    margin-left: 370px;
+    background-color: #37008E;
+    color: white;
+    border-radius: 4px;
+    border: none;
+}
+
+.neeche img{
+height: 100vh;
+margin-top: 40px;
+margin-right: 5px;
+}
+
+.page4{
+    background-image:url(video.png) ;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    width: 100%;
+}
+.page4 {
+    color:white;
+    text-align: center;
+    padding-top: 150px;
+    margin-bottom: 20px;
+}
+
+.page4 h1{
+    font-size: xx-large;
+    margin-bottom: 20px;
+}
+
+.page4 p{
+    width:1000px;
+    margin-left: 100px;
+    line-height: 25px;
+    margin-top:30px ;
+}
+
+.page5{
+    min-height:40vh;
+    width: 100%;
+    display: grid;
+    grid-template-rows: repeat(1, 1fr);
+    grid-template-columns: repeat(2,1fr);
+    justify-self: center;
+    align-self: center;
+     column-gap: 5px;
+     margin-top: 40px;
+     margin-left: 120px;
+     margin-bottom: 40px;
+}
+     
+.lines{
+    height: 250px;
+    width: 550px;
+    margin-right: 80px;
+}
+
+.lines h1{
+    font-size: 20px;
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+.lines p{
+    line-height: 30px;
+}
+
+.page6{
+    min-height: auto;
+    width: 100%;
+    background-color: #1B0058;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 40px;
+    color: white;
+    display: grid;
+    justify-self: center;
+    align-self: center;
+    grid-template-rows: repeat(1, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 120px;
+
+}
+.rows li{
+ margin-top: 8px;
+ list-style: none;
+}
+
+.rows h2{
+    font-size: larger; 
+}
+
+.rows hr{
+    width: 80%;
+    margin-top: 5px;
+}
+
+.last{
+    min-height: 5vh;
+    width: 100%;
+    background-color: #270082;
+    text-align: center;
+    color: white;
+    padding-top: 5px;
+}
+
+.main{
+    max-width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
